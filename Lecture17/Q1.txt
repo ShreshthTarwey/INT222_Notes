@@ -1,0 +1,92 @@
+Sum of All Prime Numbers Within a Range
+Problem
+Submissions
+Leaderboard
+Discussions
+Given two integers L and R, your task is to find the sum of all prime numbers that lie within the inclusive range [L,R].
+
+If there are no prime numbers in the given range, the output should be 0.
+
+Input Format
+
+The input consists of two space-separated integers L and R. L is the lower bound of the range. R is the upper bound of the range.
+
+Constraints
+
+1 ≤ L ≤ R ≤ 10^9
+
+R−L ≤ 10^6
+
+Output Format
+
+Print a single integer S, where S is the sum of all prime numbers between L and R (inclusive).
+
+Sample Input 0
+
+1 10
+Sample Output 0
+
+17
+Explanation 0
+
+Primes numbers in range [1 10] are [2, 3, 5, 7] → Sum = 17
+
+Sample Input 1
+
+10 20
+Sample Output 1
+
+60
+Explanation 1
+
+Prime number in range [10 20] are 11, 13, 17, and 19. The total sum is 60
+
+
+
+
+All Contests  CA1K23SHODD  Sum of All Prime Numbers Within a Range
+Sum of All Prime Numbers Within a Range
+Problem
+Submissions
+Leaderboard
+Discussions
+Given two integers L and R, your task is to find the sum of all prime numbers that lie within the inclusive range [L,R].
+
+If there are no prime numbers in the given range, the output should be 0.
+
+Input Format
+
+The input consists of two space-separated integers L and R. L is the lower bound of the range. R is the upper bound of the range.
+
+Constraints
+
+1 ≤ L ≤ R ≤ 10^9
+
+R−L ≤ 10^6
+
+Output Format
+
+Print a single integer S, where S is the sum of all prime numbers between L and R (inclusive).
+
+Sample Input 0
+
+1 10
+Sample Output 0
+
+17
+Explanation 0
+
+Primes numbers in range [1 10] are [2, 3, 5, 7] → Sum = 17
+
+Sample Input 1
+
+10 20
+Sample Output 1
+
+60
+Explanation 1
+
+Prime number in range [10 20] are 11, 13, 17, and 19. The total sum is 60
+
+
+

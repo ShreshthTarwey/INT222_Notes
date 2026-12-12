@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Form for saving employee</h1>
+    <form action="/hire" method="post">
+        <input type="text" placeholder="Enter a name...." name="name">
+        <input type="text" placeholder="Enter a Dept" name="dept">
+        <input type="number" placeholder="Enter salary...." name="salary">
+        <button>Send</button>
+    </form>
+    <br>
+    <h1>Form for reading employee</h1>
+    <form action="/staff">
+        <button>Send</button>
+    </form>
+    <h1>Form for promoting</h1>
+    <form action="/promote" method="post">
+        <input type="text" placeholder="Enter name of employee to promote...." name="name">
+        <input type="number" placeholder="Enter newSalary........" name="salary">
+        <button>Send</button>
+    </form>
+    <h1>Form For firing employee</h1>
+    <form action="/fire" method="post">
+        <input type="text" name="name" id="" placeholder="Enter a name to delete........">
+        <button>Send</button>
+    </form>
+</body>
+</html>

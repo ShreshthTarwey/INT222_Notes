@@ -1,0 +1,7 @@
+const fs = require('fs')
+const zlib = require('zlib')
+const readStream = fs.createReadStream('read.txt.gz')
+const writeStream = fs.createWriteStream('read_compressed.txt')
+const gunzip = zlib.createGunzip()
+readStream.pipe(gunzip).pipe(writeStream)
+console.log("File is decompressed")

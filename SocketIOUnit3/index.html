@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Chatting</h1>
+    <input type="text" placeholder="Enter a message....." id="message">
+    <button id="sendBtn">Send</button>
+    <div id="allMessages"></div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script>
+        const socket = io();
+        const message = document.getElementById("message");
+        const sendBtn = document.getElementById("sendBtn");
+        const allMessages = document.getElementById("allMessages");
+        sendBtn.addEventListener('click', (e)=>{
+            const messageVal = message.value;
+            socket.emit('user-message', messageVal);
+        })
+
+        socket.on('message', (message)=>{
+            const p = document.createElement('p');
+            p.innerHTML = message;
+            allMessages.appendChild(p);
+        });
+
+        socket.on('newUser', (message)=>{
+            const p = document.createElement('p');
+            p.innerHTML = message;
+            allMessages.appendChild(p);
+        })
+
+    </script>
+</body>
+</html>

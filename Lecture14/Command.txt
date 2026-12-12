@@ -1,0 +1,33 @@
+mkdir <First_0000>
+cd <First_0000>
+
+git clone https://github.com/devi89-wq/Personalized-diet-coach
+
+cd Personalized-diet-coach
+
+cat > README.md
+Hello THis is modified line
+
+git add .
+
+git status
+
+cat README.md
+
+git commit -m"<Father name> has done first commit"
+
+touch File2.txt
+
+cat >  File2.txt
+THis is second File
+
+cat File2.txt
+
+git status
+
+git add .
+
+git commit -m"<Student Last name> has done second commit"
+
+git push origin main
+

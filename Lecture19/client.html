@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="socket.io/socket.io.js"></script>
+    <style>
+         #div1 {
+            width: 300px;
+            background-color: wheat;
+            border: 2px solid black;
+            padding: 5px;
+            height: 300px;
+            overflow-y: auto;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" method="post">
+        <label>Name</label>
+        <input type="text" id="uname"><br>
+        <label>Message</label>
+        <input type="text" id="message"><br>
+        <input type="submit" value="send">
+    </form>
+    <div id="div1">
+
+    </div>
+    <script>
+        const socket=io()
+        var form=document.getElementById('form1')
+        var usname=document.getElementById('uname')
+        var usmessage=document.getElementById('message')
+        var chat=document.getElementById('div1')
+        form.addEventListener('submit',(e)=>{
+            e.preventDefault()
+            if(usname.value && usmessage.value){
+            socket.emit('myname',usname.value)
+            socket.emit('chatm',usmessage.value)
+            usmessage.value=""
+         }
+        })
+        
+        socket.on('myname',(usname)=>{
+            chat.innerHTML+=`<p>${usname}</p>`
+        })
+        socket.on('chatm',(msg)=>{
+            chat.innerHTML+=`<p>${msg}</p>`
+        })
+        
+    </script>
+</body>
+
+</html>
